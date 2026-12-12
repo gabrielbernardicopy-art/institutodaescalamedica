@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="img/simbolo.svg">
+<meta property="og:title" content="Instituto da Escala Médica">
+<meta property="og:description" content="Negócios digitais para médicos: do zero ou escalando o que você já vende. Nosso time executa, dentro das regras do CFM.">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:type" content="website">
+<title>Instituto da Escala Médica</title>
+<meta name="claude:search" content="Página de captação do Instituto da Escala Médica para médicos, em fundo escuro com destaques em laranja e azul. Mostra números, os três pilares do método, a jornada em três fases e os dois modelos de parceria; todo botão abre um quiz de aplicação em janela.">
+<meta name="description" content="Você cuida do consultório. Nosso time constrói e opera o seu negócio digital para você ter uma renda que não depende da sua agenda.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;
+--bg:#0a1626;--bg2:#0e1c30;--card:#13243b;--line:#243a55;--soft:#182c46;--hl:#a9c4e6;
+--tx:#eef3f9;--mut:#9fb1c8;--org:#4a75a6;--orgd:#3a5f8a;--sky:#a9c4e6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.18;margin:0 0 .5em;font-weight:400;letter-spacing:-.02em}
+h1 b,h2 b{font-weight:700;color:var(--hl)}
+h1{font-size:clamp(30px,4.2vw,50px)}h2{font-size:clamp(26px,3.3vw,40px)}h3{font-size:21px;font-weight:600}
+p{margin:0 0 1em;max-width:62ch}
+.hl{color:var(--hl);font-weight:600}
+.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px);position:relative}
+.wrap{max-width:1200px;margin:0 auto;position:relative}
+.center{text-align:center}.center p{margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:60px;padding:0 14px 0 28px;border-radius:999px;border:0;background:var(--org);color:#fff;font:700 16px "Plus Jakarta Sans",sans-serif;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;text-decoration:none;box-shadow:0 10px 40px rgba(74,117,166,.35);transition:transform .2s,background .2s}
+.btn:hover{background:var(--orgd);transform:translateY(-2px)}
+.btn svg{flex:none}
+.btn.sm{min-height:48px;padding:0 22px;font-size:14px;box-shadow:none}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.logo{font:800 15px "Plus Jakarta Sans",sans-serif;letter-spacing:.28em;text-transform:uppercase;display:inline-flex;align-items:center;gap:12px}
+.logo svg{flex:none;display:block}
+/* cursor glow */
+#glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(74,117,166,.10),transparent 65%);transform:translate(-50%,-50%);display:none}
+@media(pointer:fine) and (prefers-reduced-motion:no-preference){#glow{display:block}}
+main,header,footer{position:relative;z-index:1}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+/* hero */
+.hero{min-height:min(100vh,860px);display:flex;align-items:center;background:linear-gradient(90deg,#0a1626 0%,#0a1626 30%,rgba(10,22,38,.6) 52%,rgba(10,22,38,0) 72%),linear-gradient(0deg,#0a1626 0%,rgba(10,22,38,0) 30%),url(img/hero.jpg) right center/cover no-repeat #0a1626}
+.hero .txt{max-width:600px}
+@media(max-width:900px){.hero{align-items:flex-end;min-height:auto;padding-top:46vw;background:linear-gradient(0deg,#0a1626 45%,rgba(10,22,38,.2) 75%),url(img/hero.jpg) 70% top/auto 62vw no-repeat #0a1626}}
+.hero .wrap{width:100%}
+.hero .logo{margin-bottom:40px}
+.hero p.lead{font-size:clamp(18px,1.7vw,21px);color:#cfd9e6;font-weight:300}
+.hero .sub{margin:28px 0 14px;font-size:18px}
+.orb{aspect-ratio:1;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 30%,#1b3352,#0a1626 70%);border:1px solid var(--line);display:grid;place-items:center;animation:fl 6s ease-in-out infinite}
+.orb::before{content:"";position:absolute;inset:-14%;border-radius:50%;border:1px dashed rgba(79,179,232,.25)}
+.orb div{text-align:center}
+.orb strong{display:block;font:700 clamp(64px,9vw,120px)/1 "Plus Jakarta Sans",sans-serif;background:linear-gradient(135deg,#fff,var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent}
+.orb span{color:var(--mut);font-size:16px;letter-spacing:.12em;text-transform:uppercase}
+@keyframes fl{50%{transform:translateY(-14px)}}
+@media(prefers-reduced-motion:reduce){.orb{animation:none}}
+/* stats */
+.stats-band{background:var(--bg)}
+.stats-head{text-align:center;margin-bottom:44px}.stats-head p{margin-inline:auto;color:#cfd9e6}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:860px){.stats{grid-template-columns:minmax(0,1fr)}}
+.stat{border-radius:20px;padding:34px 28px;text-align:center;background:linear-gradient(150deg,#4f7cb0,#2c4a6e);box-shadow:0 20px 50px rgba(74,117,166,.18)}
+.stat .ico{margin-inline:auto}
+.ico{width:56px;height:56px;border-radius:12px;background:#f3f3f3;display:grid;place-items:center;margin-bottom:20px}
+.stat strong{display:block;font:700 clamp(36px,4vw,48px)/1 "Plus Jakarta Sans",sans-serif;margin-bottom:8px}
+.stat span{color:#fff;opacity:.92}
+/* depoimentos */
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+@media(max-width:860px){.vids{grid-template-columns:minmax(0,1fr)}}
+.vid .frame{aspect-ratio:16/9;border-radius:16px;background:var(--card);border:1px solid var(--line);margin-bottom:14px}
+.vid h3{margin-bottom:4px}.vid p{color:var(--mut);margin:0}
+/* split */
+.split{background:radial-gradient(ellipse 60% 70% at 80% 50%,rgba(74,117,166,.10),transparent 70%),var(--bg)}
+.split .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center}
+@media(max-width:900px){.split .wrap{grid-template-columns:minmax(0,1fr)}}
+.split p{color:#cfd9e6;font-weight:300}
+.photo{border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(74,117,166,.15);animation:fl 7s ease-in-out infinite}.photo img{display:block;width:100%;height:auto}
+@media(prefers-reduced-motion:reduce){.photo{animation:none}}
+.stack{display:grid;gap:14px}
+.stack div{border-radius:16px;padding:18px 22px;background:var(--card);border:1px solid var(--line);display:flex;gap:16px;align-items:center;font-weight:500}
+.stack div b{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(74,117,166,.15);color:var(--org)}
+
+/* pilares */
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:44px;text-align:left}
+@media(max-width:900px){.pillars{grid-template-columns:minmax(0,1fr)}}
+.hero{position:relative}.sig{position:absolute;right:clamp(20px,6vw,90px);bottom:34px;margin:0;text-align:right;font-size:.85rem;color:var(--mut)}.sig b{display:block;color:#fff;font-size:1rem}
+@media(max-width:900px){.sig{top:calc(46vw - 50px);bottom:auto}}
+.duo{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}.duo a{color:var(--tx);text-decoration:none;font-size:.92rem;font-weight:600;padding:10px 16px;border-radius:999px;border:1px solid #33506f;background:rgba(255,255,255,.04)}.duo a:hover{border-color:var(--org);color:#fff}
+.momento{background:var(--bg)}.mcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:40px;text-align:left}
+@media(max-width:860px){.mcols{grid-template-columns:minmax(0,1fr)}}
+.mcol{border-radius:24px;padding:34px 30px;background:linear-gradient(170deg,#172b45,#0d1a2c);border:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.mcol.b{border-color:rgba(74,117,166,.45);box-shadow:0 0 0 1px rgba(74,117,166,.15),0 30px 70px rgba(74,117,166,.08)}
+.mcol small{color:var(--org);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}
+.mcol h3{font-size:1.3rem;line-height:1.3;margin:0}
+.dor{list-style:none;padding:0;margin:4px 0;display:grid;gap:10px}.dor li{position:relative;padding-left:28px;color:#cfd9e6}.dor li:before{content:"✕";position:absolute;left:0;top:0;color:#ff5a4a;font-weight:700}
+.fazemos{background:rgba(74,117,166,.08);border-left:3px solid var(--org);padding:14px 16px;border-radius:10px;margin:6px 0 4px}
+.mcol .btn{align-self:flex-start;margin-top:auto}
+.mcol:target{outline:2px solid var(--org);outline-offset:4px}
+.pillar{border-radius:22px;padding:32px 28px;background:linear-gradient(170deg,#172b45,#0d1a2c);border:1px solid var(--line);border-top:3px solid var(--org)}
+.pillar .tag{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:700;letter-spacing:.14em;padding:10px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid var(--line);margin-bottom:22px}
+.pillar p{color:var(--mut);font-weight:300}
+.pillar ul{list-style:none;padding:0;margin:18px 0 0}
+.pillar li{display:flex;gap:10px;align-items:center;padding:6px 0;font-weight:500}
+.pillar li::before{content:"";flex:none;width:16px;height:16px;border-radius:50%;background:var(--org) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.3l2.6 2.6L12 5.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100%}
+/* fases */
+.phases{background:var(--bg)}
+.phases .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:48px;align-items:center}
+@media(max-width:900px){.phases .wrap{grid-template-columns:minmax(0,1fr)}.seal{display:none}}
+.seal{aspect-ratio:1;border-radius:50%;border:2px solid var(--org);display:grid;place-items:center;text-align:center;font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:14px;box-shadow:0 0 80px rgba(74,117,166,.15) inset}
+.seal strong{display:block;font-size:72px;letter-spacing:0;line-height:1;color:var(--org)}
+.phase{border-radius:18px;padding:26px 28px;background:var(--card);border-left:4px solid var(--org);margin-bottom:16px}
+.phase h3{font-size:22px}.phase h3 small{color:var(--org);font-size:14px;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:6px}
+.phase p{color:var(--mut);margin:0;font-weight:300}
+/* caminhos */
+.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:40px;text-align:left}
+@media(max-width:860px){.paths{grid-template-columns:minmax(0,1fr)}}
+.path{border-radius:22px;padding:32px;background:var(--card);border:1px solid var(--line)}
+.path.a{border-top:4px solid var(--sky)}.path.b{border-top:4px solid var(--org)}
+.path small{display:block;font-weight:600;color:var(--mut);margin-bottom:8px;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
+.path ul{padding-left:20px;margin:14px 0 0;color:#cfd9e6}.path li{margin:8px 0}
+/* cfm */
+.cfm{background:var(--bg2);border-block:1px solid var(--line)}
+.cfm .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:center}
+@media(max-width:860px){.cfm .wrap{grid-template-columns:minmax(0,1fr)}}
+.cfm ul{margin:0;padding-left:20px;color:#cfd9e6}.cfm li{margin:10px 0}
+/* cta box */
+.ctabox{max-width:1100px;margin:0 auto;text-align:center;border-radius:28px;padding:clamp(56px,8vw,96px) clamp(20px,5vw,56px);background:linear-gradient(rgba(10,22,38,.82),rgba(10,22,38,.9)),url(img/time.jpg) center/cover;border:1px solid var(--line)}
+.ctabox p{margin:0 auto 28px;color:#cfd9e6}
+/* faq */
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:19px;min-height:32px}
+details p{margin:10px 0 0;color:var(--mut)}
+/* final */
+.final{text-align:center;background:radial-gradient(ellipse 60% 70% at 50% 100%,rgba(74,117,166,.16),transparent 70%),var(--bg)}
+.final .logo{margin-bottom:36px}
+.final p{margin:0 auto 32px;color:#cfd9e6;font-weight:300}
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mut);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;border-top:1px solid var(--line)}
+/* modal + quiz */
+dialog{width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:22px;background:var(--card);color:var(--tx);overflow:auto}
+dialog::backdrop{background:rgba(2,5,10,.78);backdrop-filter:blur(4px)}
+.mhead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 22px 0}
+.mhead span{font-weight:600;color:var(--mut);font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.x{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--tx);font-size:22px;cursor:pointer}
+.quiz{padding:16px 22px 24px}
+.quiz .prog{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin-bottom:18px}
+.quiz .prog i{display:block;height:100%;background:var(--org);width:10%;transition:width .3s}
+.quiz .step-l{font-size:14px;color:var(--mut);margin-bottom:6px}
+.quiz h3{font-size:clamp(22px,2.6vw,27px);font-weight:700;margin-bottom:16px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:12px 16px;border:2px solid var(--line);border-radius:14px;background:var(--bg2);color:var(--tx);font:500 16px "Plus Jakarta Sans",sans-serif;text-align:left;cursor:pointer}
+.opt:hover,.opt.on{border-color:var(--org)}
+.opt .k{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--soft);font-weight:600;font-size:14px}
+label.f{display:block;font-weight:500;font-size:15px;margin:12px 0 6px}
+input,select,textarea{width:100%;min-height:50px;padding:10px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg2);color:var(--tx);font:16px "Plus Jakarta Sans",sans-serif}
+input:focus,textarea:focus{border-color:var(--org);outline:none}
+textarea{min-height:84px;resize:vertical}
+.row{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.row .btn{flex:1;min-height:52px;padding:0 20px;font-size:15px;box-shadow:none}
+.back{background:none;border:0;color:var(--mut);font:500 15px "Plus Jakarta Sans",sans-serif;cursor:pointer;min-height:48px;padding:0 8px}
+.err{color:#ff6b62;font-size:14px;margin-top:8px;min-height:1.2em}
+.note{font-size:13px;color:var(--mut);margin-top:12px}
+.prop{background:var(--soft);border-radius:14px;padding:18px;margin-bottom:14px}
+.prop .pct{display:flex;height:44px;border-radius:10px;overflow:hidden;font:600 15px "Plus Jakarta Sans",sans-serif;margin:4px 0 14px}
+.prop .pct span{display:flex;align-items:center;padding:0 12px;white-space:nowrap}
+.prop ul{margin:0;padding-left:20px}.prop li{margin:5px 0}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:15px;margin-top:12px}
+.chk input{width:22px;min-height:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--org)}
+</style>
+</head>
+<body>
+<div id="glow" aria-hidden="true"></div>
+
+<header class="band hero">
+  <div class="wrap">
+    <div class="txt">
+      <div class="logo"><svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#2f4f73"/><path d="M27.5 49V37H15V28h12.5v-6L32 15l4.5 7v6H49v9H36.5v12z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>Instituto da Escala Médica</div>
+      <h1>Você cuida do consultório. <b>Nosso time cuida do seu negócio digital para preparar a sua aposentadoria.</b></h1>
+      <p class="lead">Para médicos que querem <span class="hl">uma fonte de renda que não dependa do consultório</span>, começando do zero, e para médicos que <span class="hl">já vendem no digital e querem escalar ainda mais</span>. Oferta, funis, tráfego, time e operação feitos por nós, dentro das regras do CFM.</p>
+      <div class="duo"><a href="#m-comecar">Quero começar do zero</a><a href="#m-escalar">Já vendo e quero escalar</a></div>
+      <p class="sub"><b>Responda a aplicação em 2 minutos</b> e veja o modelo de parceria para o seu momento</p>
+      <button class="btn" data-open type="button">Quero aplicar <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#fff"/><path d="M15 8l6 6-6 6M7 14h13" fill="none" stroke="#4a75a6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band stats-band">
+  <div class="wrap">
+    <div class="stats-head rv">
+      <h2>Seu consultório para <b>no dia em que você para.</b></h2>
+      <p>Sua renda hoje depende de você atender. Um negócio digital continua vendendo quando você não está. Não somos mentoria: <b>o nosso time executa</b>, com regras claras sobre quem investe e quem fica com o quê.</p>
+    </div>
+    <div class="stats">
+      <div class="stat rv"><div class="ico"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="none" stroke="#4a75a6" stroke-width="2.2"/><path d="M12 9v4l3 2M9 2h6" fill="none" stroke="#4a75a6" stroke-width="2.2" stroke-linecap="round"/></svg></div><strong>72h</strong><span>para colocar os funis no ar, para quem já tem produto</span></div>
+      <div class="stat rv"><div class="ico"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" fill="none" stroke="#4a75a6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><strong>+500</strong><span>vendas por semana em uma única operação nossa</span></div>
+      <div class="stat rv"><div class="ico"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5" fill="#4a75a6"/><circle cx="17" cy="9" r="2.6" fill="#4a75a6"/><path d="M2.5 20c.6-3.6 3.4-6 6.5-6s5.9 2.4 6.5 6zM15 14.5c3 0 5.6 1.8 6.3 5.5H17" fill="#4a75a6"/></svg></div><strong>6</strong><span>especialistas em operação com o nosso time hoje</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band momento" id="momento">
+  <div class="wrap center">
+    <h2 class="rv">Em qual momento <b>você está?</b></h2>
+    <p class="rv">Quem está começando e quem já vende têm problemas diferentes. O nosso trabalho também é diferente para cada um.</p>
+    <div class="mcols">
+      <div class="mcol rv" id="m-comecar">
+        <small>Quero começar do zero</small>
+        <h3>Você sabe que precisa sair da dependência da agenda, mas não sabe por onde começar.</h3>
+        <ul class="dor">
+          <li>Sua renda para no dia em que você para de atender</li>
+          <li>Não tem tempo para aprender tráfego, funil e edição de vídeo</li>
+          <li>Já comprou curso ou mentoria e não saiu do lugar, porque faltou quem executasse</li>
+          <li>Tem receio de expor sua imagem e esbarrar nas regras do CFM</li>
+          <li>Não sabe qual produto criar nem quanto cobrar</li>
+        </ul>
+        <p class="fazemos"><b>O que fazemos:</b> definimos o produto e a oferta com você, roteirizamos as gravações e lançamos com o nosso time e a nossa verba. Você grava algumas horas por mês.</p>
+        <button class="btn" data-open type="button">Quero começar</button>
+      </div>
+      <div class="mcol b rv" id="m-escalar">
+        <small>Já vendo e quero escalar</small>
+        <h3>Você já fatura no digital, mas o crescimento travou e a operação depende de você.</h3>
+        <ul class="dor">
+          <li>Vende em lançamentos e fica no zero entre um e outro</li>
+          <li>O custo por venda subiu e o tráfego não escala sem perder margem</li>
+          <li>Agência ou time que não entrega, e você virou gerente do digital em vez de médico</li>
+          <li>Um único funil carrega o faturamento inteiro</li>
+          <li>Não sabe com clareza quanto lucra por produto</li>
+        </ul>
+        <p class="fazemos"><b>O que fazemos:</b> diagnosticamos a operação, colocamos novos funis no ar em 72h e assumimos tráfego, time e rotina de números para vender todo dia.</p>
+        <button class="btn" data-open type="button">Quero escalar</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--
+  DEPOIMENTOS — seção escondida até termos vídeos reais e autorizados.
+  Para ativar: apague o atributo "hidden" abaixo e troque cada .frame pelo embed do vídeo (Panda/YouTube).
+-->
+<section class="band" hidden>
+  <div class="wrap center">
+    <h2 class="rv">Quem já escala <b>com o nosso time</b></h2>
+    <div class="vids">
+      <div class="vid rv"><div class="frame"></div><h3>Nome do especialista</h3><p>Frase do depoimento</p></div>
+      <div class="vid rv"><div class="frame"></div><h3>Nome do especialista</h3><p>Frase do depoimento</p></div>
+      <div class="vid rv"><div class="frame"></div><h3>Nome do especialista</h3><p>Frase do depoimento</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band split">
+  <div class="wrap">
+    <div class="rv">
+      <h2>Você já construiu o conhecimento. <b>A gente transforma ele em patrimônio.</b></h2>
+      <p>Anos de faculdade, residência e consultório viram um produto digital que vende todo dia. <b>Você grava algumas horas por mês.</b> <span class="hl">Nosso time cuida de todo o resto.</span></p>
+      <p>Não existe mágica nem resultado garantido. Existe método, velocidade de execução e números abertos toda semana.</p>
+      <button class="btn" data-open type="button">Quero aplicar <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#fff"/><path d="M15 8l6 6-6 6M7 14h13" fill="none" stroke="#4a75a6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <div class="rv">
+      <div class="photo"><img src="img/time.jpg" alt="Time de marketing analisando painéis de campanha em monitores" width="1600" height="1600" loading="lazy"></div>
+      <div class="stack" style="margin-top:18px" aria-label="O que o time entrega">
+        <div><b>1</b>Oferta, preço e escada de produtos</div>
+        <div><b>2</b>Quiz, página, checkout, tráfego e automações</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap center">
+    <h2 class="rv"><b>O método por trás das nossas operações</b> no digital.</h2>
+    <p class="rv">São 3 pilares e 3 fases. <span class="hl">Você não precisa virar marqueteiro para ter uma segunda fonte de renda.</span></p>
+    <div class="pillars">
+      <div class="pillar rv">
+        <div class="tag">OFERTA</div>
+        <p>Analisamos a sua especialidade, o público e o mercado para definir o produto, o preço e a promessa, sempre dentro da publicidade médica.</p>
+        <ul><li>Análise de mercado e concorrência</li><li>Produto e escada de valor</li><li>Copy revisada pelas regras do CFM</li></ul>
+      </div>
+      <div class="pillar rv">
+        <div class="tag">AQUISIÇÃO</div>
+        <p>Construímos os funis e compramos tráfego com teto de custo por venda. Testamos ângulos e criativos toda semana.</p>
+        <ul><li>Funis no ar em 72h</li><li>Gestão diária de tráfego</li><li>Criativos roteirizados e editados</li></ul>
+      </div>
+      <div class="pillar rv">
+        <div class="tag">OPERAÇÃO</div>
+        <p>Time comercial, suporte ao aluno e reunião semanal de números. Você acompanha tudo sem virar gestor de marketing.</p>
+        <ul><li>Vendas do produto de alto valor</li><li>Atendimento e pós-venda</li><li>Números abertos toda semana</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band phases">
+  <div class="wrap">
+    <div class="seal rv" aria-hidden="true"><div><strong>3</strong>fases</div></div>
+    <div>
+      <h2 class="rv">A jornada em <b>3 fases</b></h2>
+      <div class="phase rv"><h3><small>Fase 1</small>Diagnóstico</h3><p>Aplicação, conversa com o time e definição do modelo, do produto e do posicionamento. Clareza total do caminho antes de gastar o primeiro real.</p></div>
+      <div class="phase rv"><h3><small>Fase 2</small>Construção</h3><p>Para quem já vende: funis e campanhas no ar em 72h. Para quem começa do zero: roteiros, gravações e lançamento do primeiro produto.</p></div>
+      <div class="phase rv"><h3><small>Fase 3</small>Escala</h3><p>Cortamos o que não paga e colocamos verba no que vende. Vendas diárias e um negócio estruturado que gera renda fora do consultório.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="modelos">
+  <div class="wrap center">
+    <h2 class="rv">Dois caminhos, <b>regras claras</b></h2>
+    <p class="rv">Para quem está começando, o risco é nosso. Para quem já vende, a escala é nossa. A proposta completa aparece na aplicação.</p>
+    <div class="paths">
+      <div class="path a rv">
+        <small>Ainda não tenho produto vendendo</small>
+        <h3>Expert do Instituto</h3>
+        <ul><li>O Instituto assume o investimento em tráfego, time e funis</li><li>Você grava o que solicitarmos e é remunerado por isso</li><li>Você recebe participação no lucro</li><li>Entrada por processo seletivo</li></ul>
+      </div>
+      <div class="path b rv">
+        <small>Já tenho produto faturando</small>
+        <h3>Sócio de escala</h3>
+        <ul><li>Você fica com a maior parte do lucro</li><li>Você assume o time e a verba de tráfego</li><li>Investimento inicial para a construção dos funis</li><li>Tudo no ar em 72h</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band cfm">
+  <div class="wrap">
+    <h2 class="rv">Crescer <b>dentro das regras do CFM</b></h2>
+    <ul class="rv">
+      <li>Toda copy e todo criativo seguem a Resolução CFM nº 2.336/2023 sobre publicidade médica</li>
+      <li>Sem promessa de cura, sem garantia de resultado, sem sensacionalismo</li>
+      <li>Conteúdo educativo como base, com nome, CRM e RQE quando exigido</li>
+      <li>Revisão antes de qualquer peça ir ao ar</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="ctabox rv">
+    <h2>COMECE HOJE MESMO <b>A SUA JORNADA</b></h2>
+    <p>Quanto antes o negócio digital começa, mais tempo ele tem para crescer antes da sua aposentadoria. <b>Responda a aplicação em 2 minutos</b> e nosso time chama você no WhatsApp com a proposta.</p>
+    <button class="btn" data-open type="button">Quero aplicar <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#fff"/><path d="M15 8l6 6-6 6M7 14h13" fill="none" stroke="#4a75a6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+</section>
+
+<section class="band" id="faq" style="padding-top:0">
+  <div class="wrap" style="max-width:860px">
+    <h2 class="rv">Dúvidas <b>frequentes</b></h2>
+    <details><summary>Vocês dão aula ou fazem por mim?</summary><p>Fazemos. O Instituto não é um curso. Nosso time constrói e opera a oferta, os funis, o tráfego e a operação. Você participa das decisões e grava.</p></details>
+    <details><summary>Por que perguntar se eu já tenho produto?</summary><p>Porque isso define quem assume o risco. Sem produto validado, o Instituto assume o investimento. Com produto vendendo, você assume o investimento e fica com a maior parte do resultado.</p></details>
+    <details><summary>Quanto tempo leva para começar a vender?</summary><p>Para quem já tem produto, os funis vão ao ar em até 72h depois do início do projeto. Para quem começa do zero, primeiro vêm o roteiro e as gravações.</p></details>
+    <details><summary>Quanto tempo eu preciso dedicar?</summary><p>Algumas horas por mês para gravar o que roteirizamos e uma reunião semanal de números. Todo o resto fica com o nosso time.</p></details>
+    <details><summary>Vocês garantem faturamento?</summary><p>Não. Ninguém pode garantir resultado em vendas, e na medicina isso também esbarra nas regras do CFM. Garantimos método, velocidade de execução e números abertos toda semana.</p></details>
+  </div>
+</section>
+
+<section class="band final">
+  <div class="wrap">
+    <div class="logo rv"><svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#2f4f73"/><path d="M27.5 49V37H15V28h12.5v-6L32 15l4.5 7v6H49v9H36.5v12z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>Instituto da Escala Médica</div>
+    <h2 class="rv"><b>Daqui a 12 meses</b>, onde você quer estar?</h2>
+    <p class="rv">Se você ainda não começou, com o primeiro produto vendendo todo dia. Se já vende, com uma operação que cresce sem depender de você. Nos dois casos, sem a aposentadoria presa à agenda do consultório. Responda a aplicação e veja o que é possível com um time executando por você.</p>
+    <button class="btn rv" data-open type="button">Quero aplicar <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#fff"/><path d="M15 8l6 6-6 6M7 14h13" fill="none" stroke="#4a75a6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span>Instituto da Escala Médica</span>
+  <span>Resultados variam de caso para caso e não são garantidos.</span>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlgT">
+  <div class="mhead"><span id="dlgT">Aplicação · 2 minutos</span><button class="x" id="dlgX" type="button" aria-label="Fechar">×</button></div>
+  <section class="quiz" aria-live="polite">
+    <div class="prog"><i id="bar"></i></div>
+    <div id="q"></div>
+  </section>
+</dialog>
+
+<script>
+{
+const dlg = document.getElementById('dlg');
+document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => dlg.showModal()));
+document.getElementById('dlgX').onclick = () => dlg.close();
+dlg.addEventListener('click', e => { if(e.target === dlg) dlg.close() });
+if(location.hash === '#aplicar') dlg.showModal();
+const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target) } }), {rootMargin:'0px 0px -10% 0px'});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+const g = document.getElementById('glow');
+addEventListener('pointermove', e => { g.style.left = e.clientX+'px'; g.style.top = e.clientY+'px' }, {passive:true});
+}
+</script>
+<script>
+{
+// Cole aqui a URL do Apps Script (Implantar > App da Web). Vazio = só guarda no navegador.
+const SHEETS_URL = 'https://script.google.com/macros/s/AKfycbxSWFDlYUK80cSkDvRR_pGSj70nml_UcHkx0qgmb9HlPRfPBZjVpRoDfzOSeC4WsRKy/exec';
+
+const S = {id: Date.now().toString(36) + Math.random().toString(36).slice(2,7), step:0, d:{}};
+const qs = new URLSearchParams(location.search);
+['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(k=>{ if(qs.get(k)) S.d[k]=qs.get(k) });
+const q = document.getElementById('q'), bar = document.getElementById('bar');
+const esc = s => String(s??'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function send(etapa){
+  const payload = {...S.d, id:S.id, etapa, pagina:location.href, data:new Date().toLocaleString('pt-BR')};
+  try{ const all = JSON.parse(localStorage.getItem('ie_leads')||'{}'); all[S.id]=payload; localStorage.setItem('ie_leads', JSON.stringify(all)) }catch(e){}
+  if(!SHEETS_URL) return;
+  fetch(SHEETS_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)}).catch(()=>{});
+}
+
+const choice = (key, label, opts, next) => ({type:'choice', key, label, opts, next});
+const SIM = [
+  choice('faturamento','Quanto o seu produto fatura por mês hoje?',['Até R$ 20 mil','R$ 20 a 50 mil','R$ 50 a 150 mil','Mais de R$ 150 mil']),
+  {type:'fields', label:'Conte sobre o seu produto', fields:[
+    {k:'produto', l:'Qual é o produto principal?', ph:'Ex.: curso de nutrição esportiva para médicos'},
+    {k:'ticket', l:'Preço do produto (R$)', ph:'Ex.: 997', t:'text'}]},
+  choice('verba','Quanto você consegue investir por mês em tráfego?',['Até R$ 10 mil','R$ 10 a 30 mil','R$ 30 a 100 mil','Mais de R$ 100 mil']),
+  choice('time','Você já tem time?',['Não, sou só eu','Tenho 1 ou 2 pessoas','Tenho time de marketing e vendas']),
+  {type:'prop', modelo:'Sócio de escala 70/30'}
+];
+const NAO = [
+  choice('seguidores','Quantos seguidores você tem no Instagram?',['Menos de 5 mil','5 a 30 mil','30 a 100 mil','Mais de 100 mil']),
+  {type:'fields', label:'Sobre o seu conhecimento', fields:[
+    {k:'tema', l:'Qual tema você domina que as pessoas procuram?', ph:'Ex.: emagrecimento depois dos 40', t:'area'}]},
+  choice('gravacao','Quantas horas por semana você tem para gravar?',['Até 2 horas','2 a 5 horas','Mais de 5 horas']),
+  {type:'prop', modelo:'Expert do Instituto 95/5'}
+];
+const CONTACT = {type:'fields', label:'Para onde mandamos a sua proposta?', contact:true, fields:[
+  {k:'nome', l:'Nome completo', ph:'Dr(a). Nome Sobrenome', req:1},
+  {k:'whatsapp', l:'WhatsApp com DDD', ph:'(11) 99999-9999', t:'tel', req:1},
+  {k:'instagram', l:'@ do Instagram', ph:'@seuperfil', req:1},
+  {k:'especialidade', l:'Sua especialidade médica', ph:'Ex.: endocrinologia', req:1}]};
+
+const flow = () => [ {type:'choice', key:'tem_produto', label:'Você já tem produto faturando hoje?', opts:['Sim, já vendo um produto digital','Não, ainda não tenho produto vendendo']}, CONTACT, ...(S.d.tem_produto?.startsWith('Sim')?SIM:NAO) ];
+
+function render(){
+  const f = flow(), st = f[S.step], total = S.d.tem_produto ? f.length : 6;
+  bar.style.width = Math.max(10, ((S.step+1)/total)*100) + '%';
+  const head = `<div class="step-l">Etapa ${S.step+1} de ${total}</div>`;
+  const back = S.step>0 ? `<button class="back" id="bk" type="button">Voltar</button>` : '';
+  if(st.type==='choice'){
+    q.innerHTML = head + `<h3>${esc(st.label)}</h3><div class="opts">` + st.opts.map((o,i)=>`<button type="button" class="opt${S.d[st.key]===o?' on':''}" data-v="${esc(o)}"><span class="k">${String.fromCharCode(65+i)}</span>${esc(o)}</button>`).join('') + `</div><div class="row">${back}</div>`;
+    q.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{ S.d[st.key]=b.dataset.v; if(st.key==='tem_produto'){S.d.modelo = b.dataset.v.startsWith('Sim')?'70/30':'95/5'} S.step++; render() });
+  } else if(st.type==='fields'){
+    q.innerHTML = head + `<h3>${esc(st.label)}</h3><form id="fm" novalidate>` + st.fields.map(x=>`<label class="f" for="f_${x.k}">${esc(x.l)}</label>` + (x.t==='area'?`<textarea id="f_${x.k}" placeholder="${esc(x.ph)}">${esc(S.d[x.k])}</textarea>`:`<input id="f_${x.k}" type="${x.t||'text'}" placeholder="${esc(x.ph)}" value="${esc(S.d[x.k])}" ${x.t==='tel'?'inputmode="tel" autocomplete="tel"':''} ${x.k==='nome'?'autocomplete="name"':''}>`)).join('') + `<div class="err" id="er"></div><div class="row">${back}<button class="btn" type="submit">Continuar</button></div>` + (st.contact?`<p class="note">Seus dados ficam só com o time do Instituto da Escala Médica.</p>`:'') + `</form>`;
+    q.querySelector('#fm').onsubmit = e => {
+      e.preventDefault();
+      for(const x of st.fields){ S.d[x.k] = q.querySelector('#f_'+x.k).value.trim() }
+      const miss = st.fields.find(x=>(x.req||!st.contact) && !S.d[x.k]);
+      if(miss){ q.querySelector('#er').textContent = 'Preencha: ' + miss.l; return }
+      if(st.contact && S.d.whatsapp.replace(/\D/g,'').length<10){ q.querySelector('#er').textContent='Confira o WhatsApp com DDD.'; return }
+      if(st.contact){ S.d.instagram = '@'+S.d.instagram.replace(/^@+/,''); send('contato') }
+      S.step++; render();
+    };
+  } else if(st.type==='prop'){
+    const sim = S.d.tem_produto.startsWith('Sim');
+    q.innerHTML = head + `<h3>${sim?'Sua proposta: Sócio de escala':'Sua proposta: Expert do Instituto'}</h3>` + (sim ? `
+      <div class="prop">
+        <div class="pct"><span style="width:70%;background:#4a75a6;color:#fff">Você 70%</span><span style="width:30%;background:#2a4a70;color:#fff">Instituto 30%</span></div>
+        <ul>
+          <li>Você fica com <b>70% do lucro líquido</b> e o Instituto com 30% de tudo o que gerarmos</li>
+          <li>Você assume o custo do time e o investimento em tráfego</li>
+          <li>Investimento inicial de <b>R$ 30 mil</b> para a construção dos funis</li>
+          <li>Funis e campanhas <b>no ar em 72h</b> após o início do projeto</li>
+        </ul>
+      </div>` : `
+      <div class="prop">
+        <div class="pct"><span style="width:95%;background:#2a4a70;color:#fff">Instituto assume 100% do risco</span><span style="width:5%;min-width:62px;background:#4a75a6;color:#fff">5%</span></div>
+        <ul>
+          <li>O Instituto assume <b>todo o investimento</b> em tráfego, time e funis</li>
+          <li>Você recebe <b>5% do lucro</b> do projeto</li>
+          <li>E mais <b>R$ 5 a 10 mil</b>, pagos uma única vez, pelas gravações que solicitarmos (valor conforme a demanda)</li>
+          <li>Válido para quem for aprovado no processo seletivo</li>
+        </ul>
+      </div>`) + `
+      <form id="fp" novalidate>
+        <label class="chk"><input type="checkbox" id="ok"> <span>Li a proposta e quero seguir para a conversa com o time.</span></label>
+        <div class="err" id="er"></div>
+        <div class="row">${back}<button class="btn" type="submit">Enviar aplicação</button></div>
+      </form>`;
+    q.querySelector('#fp').onsubmit = e => {
+      e.preventDefault();
+      if(!q.querySelector('#ok').checked){ q.querySelector('#er').textContent='Marque a caixa para confirmar.'; return }
+      S.d.aceite = 'sim'; send('aplicacao'); S.step++; done();
+    };
+  }
+  const bk = q.querySelector('#bk'); if(bk) bk.onclick = () => { S.step--; render() };
+}
+function done(){
+  bar.style.width='100%';
+  q.innerHTML = `<h3>Aplicação recebida, ${esc((S.d.nome||'').split(' ')[0]||'doutor(a)')}.</h3><p>Nosso time chama você no WhatsApp ${esc(S.d.whatsapp)} em até 1 dia útil para a conversa.</p><p class="note">Enquanto isso, siga o Instituto da Escala Médica no Instagram.</p>`;
+}
+render();
+}
+</script>
+</body>
+</html>
